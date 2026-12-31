@@ -340,6 +340,7 @@ fa_18c_early;fa_18c_early;fighter;F/A-18C (Early) Hornet
 fa_18c_finland;fa_18c_finland;fighter;F-18C Hornet (Finland)
 fa_18c_late;fa_18c_late;fighter;F/A-18C (Late) Hornet
 fa_18c_late_switzerland;fa_18c_late_switzerland;fighter;F/A-18C (Late) Hornet (Germany)
+fa_18c_mlu_2_finland;fa_18c_mlu_2_finland;fighter;F/A-18C MLU 2 Hornet (Finland)
 fa_18c_switzerland;fa_18c_late_switzerland;fighter;F/A-18C Hornet (Germany)
 fa_18d_late;fa_18d_late_malaysia;fighter;F/A-18D Hornet
 fa_18d_late_malaysia;fa_18d_late_malaysia;fighter;F/A-18D (Late) Hornet
@@ -563,7 +564,9 @@ mig_29_9_12b_hungary;mig_29_9_12_germany;fighter;MiG-29 (9-12B) (Hungary)
 mig_29_9_12g;mig_29_9_12g;fighter;MiG-29 (9-12G) (Germany)
 mig_29_9_13;mig_29_9_13;fighter;MiG-29 (9-13)
 mig_29k_india;mig_29kr_9_41r;fighter;MiG-29K
+mig_29kr_9_41r;mig_29kr_9_41r;fighter;MiG-29KR (9-41R)
 mig_29m2_egypt;mig_29m2;fighter;MiG-29M2
+mig_29m_9_15;mig_29m_9_15;fighter;MiG-29M (9-15)
 mig_29n;mig_29_9_12g;fighter;MiG-29N (9-12SD)
 mig_29smt_9_19;mig_29smt_9_19;fighter;MiG-29SMT (9-19)
 mig_29smt_9_19_killstreak;mig_29smt_9_19;fighter;MiG-29SMT (9-19)
@@ -769,8 +772,13 @@ su-7bkl_killstreak;su-7bkl;strike;Su-7BKL (su-7bkl_killstreak)
 su-7bmk;su-7bmk;strike;Su-7BMK
 su-8;su-8;strike;Su-8
 su_15tm;su_15tm;fighter;Su-15TM
+su_17m4;su_17m4;strike;Su-17M4
 su_17m4_china_killstreak;su_17m4;strike;Su-17M4 (China)
 su_17m4_killstreak;su_17m4;strike;Su-17M4
+su_22m3;su_22m3;strike;Su-22M3
+su_22m3_hungary;su_22m3;strike;Su-22M3 (Hungary)
+su_22m4;su_22m4;strike;Su-22M4 (Germany)
+su_22m4_de_wtd61;su_22m4;strike;Su-22M4 WTD61 (Germany)
 su_22m4_iriaf;su_22m4;strike;Su-22M4
 su_22um3k;su_22um3k;strike;Su-22UM3K (Germany)
 su_24m;su_24m;strike;Su-24M
